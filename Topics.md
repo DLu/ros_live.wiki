@@ -8,3 +8,4 @@
 | ROS and UAV                                 | 1     |
 | Testing ROS based Robots. How can CI/CD be integrated? Which aspects to test? What can be the definition of "blackbox" or "whitebox" testing in robotics ... | 2 |
 | ROS from source in non-Ubuntu/non-Debian distributions | 1 |
+| Message formats and IDL Mappings in ROS and ROS 2| 1 |
