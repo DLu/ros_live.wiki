@@ -1,11 +1,11 @@
 | Topic                                       | Votes |
 | ---                                         | ---   | 
 | Robot Description Formats                   | 11    |
-| Developing in ROS - Everyday Frustrations   | 7     |
+| Developing in ROS - Everyday Frustrations   | 8     |
 | Documentation and Finding Packages for X    | 7     |
 | ROS 2.016 - What's the plan for this year   | 1     |
-| Best Practices                              | 1     |
+| Best Practices                              | 2     |
 | ROS and UAV                                 | 1     |
 | Testing ROS based Robots. How can CI/CD be integrated? Which aspects to test? What can be the definition of "blackbox" or "whitebox" testing in robotics ... | 4 |
-| ROS from source in non-Ubuntu/non-Debian distributions | 1 |
+| ROS from source in non-Ubuntu/non-Debian distributions | 2 |
 | Message formats and IDL Mappings in ROS and ROS 2| 1 |
