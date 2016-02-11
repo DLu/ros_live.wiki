@@ -1,6 +1,6 @@
 | Topic                                       | Votes |
 | ---                                         | ---   | 
-| Robot Description Formats                   | 11    |
+| Robot Description Formats                   | 12    |
 | Developing in ROS - Everyday Frustrations   | 9     |
 | Documentation and Finding Packages for X    | 7     |
 | ROS 2.016 - What's the plan for this year   | 1     |
