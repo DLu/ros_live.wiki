@@ -16,3 +16,4 @@ RobotStatePublisher REP
  * Will synchronizing URDF changes between multiple machines be a special case?
  * How would Gazebo accept URDF changes / load new models?
  * How would Kinematic chains be updated?
+ * How are people going from CAD to URDF and SDF? Is everyone writing both by hand?
