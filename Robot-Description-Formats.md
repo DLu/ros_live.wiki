@@ -3,7 +3,8 @@
  * URDF 
  * SDF (Gazebo Model builder?)
  * SRDF 
- * Collada? (STEP?)
+ * Collada?
+ * STEP (STP)?
  * RobotStatePublisher changes
 
 ## Questions to be Answered ##
