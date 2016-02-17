@@ -7,7 +7,7 @@
  * STEP (STP)?
  * RobotStatePublisher changes
 
-# Enhancement Proposals/Ideas
+## Enhancement Proposals/Ideas
 mostly handled by Jackie. If you see an idea that is appealing to you, consider volunteering to champion it. If you see something that you think is a bad idea, speak up.
 
 * robot_state_publisher
