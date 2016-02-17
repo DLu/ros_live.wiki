@@ -20,6 +20,7 @@ mostly handled by Jackie. If you see an idea that is appealing to you, consider 
   * Replace dependency on TF with Eigen in collada_urdf and possibly elsewhere: https://github.com/ros/robot_model/issues/119
 
 * urdfdom
+  * The URDF spec and the URDF C++/Python parser APIs appear to have diverged over time. We should discuss and address this.
   * Actuator inertia: https://github.com/ros/urdfdom/issues/78
 
 ## Questions to be Answered ##
