@@ -5,6 +5,7 @@
  * SRDF 
  * Collada?
  * STEP (STP)?
+ * URDF and robot_model tools
  * RobotStatePublisher changes
 
 ## Enhancement Proposals/Ideas
