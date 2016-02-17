@@ -7,6 +7,20 @@
  * STEP (STP)?
  * RobotStatePublisher changes
 
+# Enhancement Proposals/Ideas
+mostly handled by Jackie. If you see an idea that is appealing to you, consider volunteering to champion it. If you see something that you think is a bad idea, speak up.
+
+* robot_state_publisher
+  * Add support for subclassing: https://github.com/ros/robot_state_publisher/issues/25
+  * Default constructor: https://github.com/ros/robot_state_publisher/pull/43
+  * Array of URDF (issue lives in robot_model but relates to robot_state_pub): https://github.com/ros/robot_model/issues/48
+
+* robot_model
+  * Replace dependency on TF with Eigen in collada_urdf and possibly elsewhere: https://github.com/ros/robot_model/issues/119
+
+* urdfdom
+  * Actuator inertia: https://github.com/ros/urdfdom/issues/78
+
 ## Questions to be Answered ##
 
 URDF Questions
