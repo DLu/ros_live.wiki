@@ -7,6 +7,10 @@
  * STEP (STP)?
  * URDF and robot_model tools
  * RobotStatePublisher changes
+ * Improve adherence to SPOT/DRY principles for ROS models (e.g. redundant information, hierarchical models, robot/item instances)? 
+ * xacro vs bare URDF vs SDF
+ * MoveIt PlanningScene from URDF/SDF
+ * gazebo/SDF <-> rviz/MoveIt sync (e.g. http://wiki.ros.org/gazebo2rviz)
 
 ## Enhancement Proposals/Ideas
 mostly handled by Jackie. If you see an idea that is appealing to you, consider volunteering to champion it. If you see something that you think is a bad idea, speak up.
