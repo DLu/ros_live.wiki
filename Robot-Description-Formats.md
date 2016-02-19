@@ -23,6 +23,7 @@ mostly handled by Jackie. If you see an idea that is appealing to you, consider 
 
 * robot_model
   * Replace dependency on TF with Eigen in collada_urdf and possibly elsewhere: https://github.com/ros/robot_model/issues/119
+  * Mutable robot_description parameter in URDF: https://github.com/ros/robot_model/pull/124
 
 * urdfdom
   * The URDF spec and the URDF C++/Python parser APIs appear to have diverged over time. We should discuss and address this.
@@ -40,3 +41,6 @@ RobotStatePublisher REP Questions
  * Will synchronizing URDF changes between multiple machines be a special case?
  * How would Gazebo accept URDF changes / load new models?
  * How would Kinematic chains be updated?
+ * Current candidate reference implementations:
+    * https://github.com/ros/robot_state_publisher/pull/31
+    * https://github.com/ros/robot_model/pull/124
