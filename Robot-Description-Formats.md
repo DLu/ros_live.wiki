@@ -20,6 +20,8 @@ mostly handled by Jackie. If you see an idea that is appealing to you, consider 
   * Default constructor: https://github.com/ros/robot_state_publisher/pull/43
      * Requires discarding `const` qualifier on private member `model_` (URDF::Model)
   * Array of URDF (issue lives in robot_model but relates to robot_state_pub): https://github.com/ros/robot_model/issues/48
+  * Rethink's implementation of mutability in the robot state pub:
+     https://github.com/RethinkRobotics/mutable_robot_state_publisher
 
 * robot_model
   * Replace dependency on TF with Eigen in collada_urdf and possibly elsewhere: https://github.com/ros/robot_model/issues/119
