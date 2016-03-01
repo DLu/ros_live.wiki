@@ -2,7 +2,7 @@
 
 | Topic                                       | Votes |
 | ---                                         | ---   | 
-| Developing in ROS - Everyday Frustrations   | 10     |
+| Developing in ROS - Everyday Frustrations   | 11     |
 | Documentation and Finding Packages for X    | 8     |
 | Testing ROS based Robots. How can CI/CD be integrated? Which aspects to test? What can be the definition of "blackbox" or "whitebox" testing in robotics ... | 8 |
 | Best Practices                              | 3     |
