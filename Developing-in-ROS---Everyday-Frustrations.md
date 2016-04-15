@@ -3,6 +3,7 @@
  * Handling big Rosbags. Support for easier splitting, merging and piece-wise handling?
  * Outdated docs (e.g python tutorials with `roslib.load_manifest()`) without any mention that it isn't needed with catkin)
  * Easily delaying nodes in launch files
+ * Tuning the navigation stack's parameters (especially `amcl` and the local planners)
 
 # Steep learning curve
  * Transitioning from being a ROS user to a ROS developer
