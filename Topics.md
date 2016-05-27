@@ -12,6 +12,7 @@
 | Open-source development problems: Overloaded maintainers, PRs & issues waiting forever, many diverging forks, etc. | 2 |
 | Message formats and IDL Mappings in ROS and ROS 2| 1 |
 | Preparing the 2.0 upgrade: splitting communication from processing, avoiding packages (nodelets ...) | 1 |
+| [Standardized ROS development environments and workflows using Vagrant, Docker, etc.](http://answers.ros.org/question/234935) | 1 |
 
 # Discussed Topics
 | Topic                                       | Votes |
