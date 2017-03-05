@@ -2,9 +2,7 @@
 
 | Topic                                       | Votes |
 | ---                                         | ---   | 
-| [[Developing in ROS - Everyday Frustrations]]   | 15     |
 | Testing ROS based Robots. How can CI/CD be integrated? Which aspects to test? What can be the definition of "blackbox" or "whitebox" testing in robotics ... | 10 |
-| Documentation and Finding Packages for X    | 8     |
 | Best Practices                              | 6     |
 | ROS from source in non-Ubuntu/non-Debian distributions | 4 |
 | ROS 2.016 - What's the plan for this year   | 2     |
@@ -18,3 +16,5 @@
 | Topic                                       | Votes |
 | ---                                         | ---   | 
 | [[Robot Description Formats]]               | 13    |
+| [[Developing in ROS - Everyday Frustrations]] | 15 | 
+| [[Documentation and Finding Packages]]   | 8     |
