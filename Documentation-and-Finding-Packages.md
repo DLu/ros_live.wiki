@@ -5,4 +5,7 @@
  * Community-wide code review network
 
 ## Submitted Questions
- * ?
+ 1. can we come up with a way to nicely integrate generated docs (like Sphinx / Jekyl output) into the wiki (perhaps: integrate == embed)? (gavanderhoorn)
+ 1. should the wiki actually be one giant inter-linked Sphinx doc? (gavanderhoorn)
+ 1. how to efficiently document multiple different versions of a package in a single ROS version? Could we use version selectors (like on the Gazebo wiki)? (gavanderhoorn)
+ 1. 
